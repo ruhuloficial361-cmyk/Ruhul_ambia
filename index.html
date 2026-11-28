@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official personal website of Ruhul Ambia from Sylhet, Bangladesh.">
+  <meta name="theme-color" content="#090909">
+  <title>Ruhul Ambia | Official Website</title>
+  <style>
+    :root{--bg:#090909;--panel:#131313;--gold:#d7b56d;--muted:#aaa;--line:#292929;--white:#f5f2eb}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#090909ee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.12em}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;font-size:13px;color:#ccc}nav a:hover,.social a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:8px}
+    .hero{min-height:620px;display:grid;place-items:center;text-align:center;padding:90px 0 80px;background:radial-gradient(ellipse at 50% 20%,#392c1640,transparent 48%),linear-gradient(180deg,#0d0d0d,#090909)}
+    .eyebrow,.section-kicker{color:var(--gold);font-size:10px;letter-spacing:.25em;text-transform:uppercase}.avatar{width:116px;height:116px;margin:24px auto 18px;border-radius:50%;border:1px solid #9d7b3d;padding:5px;background:linear-gradient(135deg,#d7b56d,#4b3517)}
+    .avatar-inner{height:100%;border-radius:50%;display:grid;place-items:center;background:#171717;color:var(--gold);font-family:Georgia,serif;font-size:36px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,8vw,76px);font-weight:500;letter-spacing:.02em;margin:8px 0}.hero h1 span{color:var(--gold)}
+    .subtitle{color:#c1c1c1;letter-spacing:.12em;text-transform:uppercase;font-size:12px}.intro{max-width:590px;margin:22px auto;color:var(--muted);font-size:15px}.actions,.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+    .btn{padding:12px 20px;border-radius:4px;border:1px solid var(--gold);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.btn.primary{background:var(--gold);color:#111;font-weight:700}.btn:hover{transform:translateY(-2px);transition:.2s}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-title{font:500 clamp(30px,5vw,44px) Georgia,serif;margin:8px 0 28px}.section-title span{color:var(--gold)}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}.body-copy{color:#b8b8b8;max-width:680px}.info-card,.card{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);padding:24px;border-radius:8px}
+    .info-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.info-row:last-child{border:0}.info-row span:first-child{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{font:500 20px Georgia,serif;margin:8px 0}.card p{font-size:13px;color:var(--muted);margin:0}.icon{color:var(--gold);font-size:20px}
+    .social a{display:flex;justify-content:space-between;align-items:center;padding:17px 18px;border:1px solid var(--line);border-radius:6px;background:#111;font-size:14px}.social small{color:#888}.note{font-size:12px;color:#858585;margin-top:20px}.gold{color:var(--gold)}
+    .contact-box{text-align:center;padding:42px 24px;background:radial-gradient(ellipse at top,#3a2b1740,transparent 65%),#111;border:1px solid var(--line);border-radius:10px}.contact-box p{color:var(--muted);max-width:540px;margin:0 auto 22px}
+    footer{padding:28px 0;color:#777;font-size:12px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#0c0c0c;border-bottom:1px solid var(--line);flex-direction:column}.menu{display:block}nav.open{display:flex}.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.hero{min-height:570px}}
+    @media(max-width:460px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1100px)}section{padding:60px 0}.hero{padding:70px 0}.hero h1{font-size:43px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">RUHUL<span>.</span></a>
+      <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Toggle navigation">MENU</button>
+      <nav>
+        <a href="#about">About</a><a href="#social">Social</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Official Personal Website</div>
+        <div class="avatar"><div class="avatar-inner">RA</div></div>
+        <h1>Ruhul <span>Ambia</span></h1>
+        <div class="subtitle">Personal · Professional · Official</div>
+        <p class="intro">Welcome to my digital space. Discover my profile, education, skills, professional information and official social platforms — all in one place.</p>
+        <div class="actions"><a class="btn primary" href="#about">Explore Profile</a><a class="btn" href="#contact">Get in Touch</a></div>
+      </div>
+    </section>
+
+    <section id="about"><div class="wrap">
+      <div class="section-kicker">01 / About</div><h2 class="section-title">A little <span>about me.</span></h2>
+      <div class="about-grid"><div><p class="body-copy">I’m Ruhul Ambia, based in Sylhet, Bangladesh. This website is my official online profile — a central place to share my background, learning journey, skills and professional links.</p><p class="body-copy">I believe in continuous learning, clear communication and building meaningful connections.</p></div>
+      <div class="info-card"><div class="info-row"><span>Full name</span><strong>Ruhul Ambia</strong></div><div class="info-row"><span>Location</span><strong>Sylhet, Bangladesh</strong></div><div class="info-row"><span>Education</span><strong>HSC · Commerce</strong></div><div class="info-row"><span>Batch</span><strong>2028</strong></div><div class="info-row"><span>Website</span><strong class="gold">Official Profile</strong></div></div></div>
+    </div></section>
+
+    <section id="social"><div class="wrap">
+      <div class="section-kicker">02 / Connect</div><h2 class="section-title">Find me <span>online.</span></h2>
+      <div class="grid social">
+        <a href="https://www.facebook.com/share/18iMvnymHM/" target="_blank" rel="noopener"><span><b>Facebook</b><br><small>Connect on Facebook</small></span><span class="gold">↗</span></a>
+        <a href="https://www.instagram.com/ruh_361" target="_blank" rel="noopener"><span><b>Instagram</b><br><small>Follow on Instagram</small></span><span class="gold">↗</span></a>
+        <a href="https://www.tiktok.com/@ruh__361" target="_blank" rel="noopener"><span><b>TikTok</b><br><small>Watch my videos</small></span><span class="gold">↗</span></a>
+        <a href="https://wa.me/qr/6X7EWW63NKA6L1" target="_blank" rel="noopener"><span><b>WhatsApp</b><br><small>Send a message</small></span><span class="gold">↗</span></a>
+        <a href="#" onclick="return false" aria-disabled="true"><span><b>YouTube</b><br><small>Channel coming soon</small></span><span class="gold">—</span></a>
+        <a href="https://t.me/ruhul_369" target="_blank" rel="noopener"><span><b>Telegram</b><br><small>Connect on Telegram</small></span><span class="gold">↗</span></a>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-kicker">03 / Education</div><h2 class="section-title">Learning <span>journey.</span></h2>
+      <div class="card"><div class="section-kicker">HSC · Commerce</div><h3>Higher Secondary Certificate</h3><p>HSC Batch 2028 · Commerce Group</p><p class="note">Institution name and academic achievements can be added here.</p></div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-kicker">04 / Capabilities</div><h2 class="section-title">Skills & <span>interests.</span></h2>
+      <div class="grid"><div class="card"><h3>Marketing</h3><p>Marketing fundamentals and promotion.</p></div><div class="card"><h3>Communication</h3><p>Clear communication and teamwork.</p></div><div class="card"><h3>Selling</h3><p>Customer interaction and selling skills.</p></div><div class="card"><h3>Electrical work</h3><p>Practical electrical skills and experience.</p></div><div class="card"><h3>Personal growth</h3><p>Learning, discipline and self-development.</p></div><div class="card"><h3>Football</h3><p>Sports and football development.</p></div></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact-box">
+      <div class="section-kicker">05 / Contact</div><h2 class="section-title">Let’s <span>connect.</span></h2>
+      <p>For professional inquiries, collaboration or a friendly hello, connect through my official social accounts.</p>
+      <div class="contact-links"><a class="btn primary" href="https://wa.me/qr/6X7EWW63NKA6L1" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.instagram.com/ruh_361" target="_blank" rel="noopener">Instagram</a></div>
+    </div></div></section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> Ruhul Ambia. All rights reserved.</span><span>Designed in <span class="gold">◆</span> Black Luxury</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
